@@ -11,7 +11,8 @@ export default {
     },
     nav: [
       { text: "首页", link: "/" },
-      { text: "其他", link: "/others/" }
+      { text: "其他", link: "/others/" },
+      { text: "AI 写作", link: "/ai/" }
     ],
     socialLinks: [
       {
@@ -69,6 +70,43 @@ export default {
           items: [
             { text: "Hook", link: "/others/Hook" },
             { text: "跨域", link: "/others/跨域" }
+          ]
+        }
+      ],
+      "/others/agent-skills/": [
+        {
+          text: "AI 写作",
+          items: [
+            { text: "Agent Skills", link: "/others/agent-skills/" },
+            { text: "Superpowers 工作流", link: "/others/agent-skills/superpowers" },
+            {
+              text: "Superpowers 源代码结构解析",
+              link: "/others/agent-skills/superpowers-源码结构",
+            },
+            { text: "优秀 Skill 写法总结", link: "/others/agent-skills/优秀skill写法" },
+            {
+              text: "2026 活跃开源 Agent 项目架构梳理",
+              link: "/others/agent-skills/开源项目架构梳理",
+            },
+          ]
+        }
+      ],
+      "/ai/": [
+        {
+          text: "AI 写作",
+          items: [
+            { text: "汇总", link: "/ai/" },
+            { text: "Agent Skills", link: "/others/agent-skills/" },
+            { text: "Superpowers 工作流", link: "/others/agent-skills/superpowers" },
+            {
+              text: "Superpowers 源代码结构解析",
+              link: "/others/agent-skills/superpowers-源码结构",
+            },
+            { text: "优秀 Skill 写法总结", link: "/others/agent-skills/优秀skill写法" },
+            {
+              text: "2026 活跃开源 Agent 项目架构梳理",
+              link: "/others/agent-skills/开源项目架构梳理",
+            },
           ]
         }
       ]

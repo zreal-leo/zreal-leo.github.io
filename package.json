@@ -25,6 +25,7 @@
   },
   "homepage": "https://github.com/zreal-leo/zreal-leo.github.io#readme",
   "dependencies": {
+    "mermaid": "^11.15.0",
     "vitepress": "2.0.0-alpha.17",
     "vue": "^3.5.30"
   },
