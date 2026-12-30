@@ -1,0 +1,1 @@
+import{it as e,n as t,vt as n}from"./chunks/framework.B9ZI2SGc.js";var r=JSON.parse(`{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"js/ArrayBuffer.md","filePath":"js/ArrayBuffer.md"}`),i=t({name:`js/ArrayBuffer.md`},[[`render`,function(t,r,i,a,o,s){return n(),e(`div`)}]]);export{r as __pageData,i as default};

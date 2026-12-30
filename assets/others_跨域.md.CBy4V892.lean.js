@@ -1,1 +1,0 @@
-import{_ as i,o as a,c as n,ak as l}from"./chunks/framework.C-WF5q-n.js";const c=JSON.parse('{"title":"跨域","description":"","frontmatter":{},"headers":[],"relativePath":"others/跨域.md","filePath":"others/跨域.md"}'),e={name:"others/跨域.md"};function t(h,s,p,k,r,d){return a(),n("div",null,[...s[0]||(s[0]=[l("",28)])])}const o=i(e,[["render",t]]);export{c as __pageData,o as default};

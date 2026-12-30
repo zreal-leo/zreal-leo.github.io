@@ -1,0 +1,1 @@
+import{at as e,it as t,n,vt as r}from"./chunks/framework.B9ZI2SGc.js";var i=JSON.parse(`{"title":"手写 Promise","description":"","frontmatter":{},"headers":[],"relativePath":"js/手写Promise.md","filePath":"js/手写Promise.md"}`),a=n({name:`js/手写Promise.md`},[[`render`,function(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",54)]])}]]);export{i as __pageData,a as default};

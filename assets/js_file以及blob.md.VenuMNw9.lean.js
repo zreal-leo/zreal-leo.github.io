@@ -1,0 +1,1 @@
+import{at as e,it as t,n,vt as r}from"./chunks/framework.B9ZI2SGc.js";var i=JSON.parse(`{"title":"file 以及 blob","description":"","frontmatter":{},"headers":[],"relativePath":"js/file以及blob.md","filePath":"js/file以及blob.md"}`),a=n({name:`js/file以及blob.md`},[[`render`,function(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",14)]])}]]);export{i as __pageData,a as default};

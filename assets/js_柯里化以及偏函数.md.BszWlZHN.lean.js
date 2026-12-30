@@ -1,0 +1,1 @@
+import{at as e,it as t,n,vt as r}from"./chunks/framework.B9ZI2SGc.js";var i=JSON.parse(`{"title":"柯里化和偏函数","description":"","frontmatter":{},"headers":[],"relativePath":"js/柯里化以及偏函数.md","filePath":"js/柯里化以及偏函数.md"}`),a=n({name:`js/柯里化以及偏函数.md`},[[`render`,function(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",23)]])}]]);export{i as __pageData,a as default};

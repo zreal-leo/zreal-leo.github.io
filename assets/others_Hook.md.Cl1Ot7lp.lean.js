@@ -1,0 +1,1 @@
+import{at as e,it as t,n,vt as r}from"./chunks/framework.B9ZI2SGc.js";var i=JSON.parse(`{"title":"React Hook","description":"","frontmatter":{},"headers":[],"relativePath":"others/Hook.md","filePath":"others/Hook.md"}`),a=n({name:`others/Hook.md`},[[`render`,function(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",47)]])}]]);export{i as __pageData,a as default};

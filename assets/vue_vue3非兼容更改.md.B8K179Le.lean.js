@@ -1,0 +1,1 @@
+import{at as e,it as t,n,vt as r}from"./chunks/framework.B9ZI2SGc.js";var i=JSON.parse(`{"title":"vue3 非兼容更改","description":"","frontmatter":{},"headers":[],"relativePath":"vue/vue3非兼容更改.md","filePath":"vue/vue3非兼容更改.md"}`),a=n({name:`vue/vue3非兼容更改.md`},[[`render`,function(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",26)]])}]]);export{i as __pageData,a as default};

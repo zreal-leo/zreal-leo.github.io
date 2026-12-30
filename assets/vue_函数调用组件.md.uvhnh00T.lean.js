@@ -1,0 +1,1 @@
+import{at as e,it as t,n,vt as r}from"./chunks/framework.B9ZI2SGc.js";var i=JSON.parse(`{"title":"函数式调用 vue 组件","description":"","frontmatter":{},"headers":[],"relativePath":"vue/函数调用组件.md","filePath":"vue/函数调用组件.md"}`),a=n({name:`vue/函数调用组件.md`},[[`render`,function(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",46)]])}]]);export{i as __pageData,a as default};

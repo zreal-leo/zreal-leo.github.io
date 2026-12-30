@@ -1,0 +1,1 @@
+import{at as e,it as t,n,vt as r}from"./chunks/framework.B9ZI2SGc.js";var i=JSON.parse(`{"title":"组合式 API","description":"","frontmatter":{},"headers":[],"relativePath":"vue/组合式API.md","filePath":"vue/组合式API.md"}`),a=n({name:`vue/组合式API.md`},[[`render`,function(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",13)]])}]]);export{i as __pageData,a as default};

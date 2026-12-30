@@ -1,0 +1,1 @@
+import{at as e,it as t,n,vt as r}from"./chunks/framework.B9ZI2SGc.js";var i=JSON.parse(`{"title":"JS 数据类型","description":"","frontmatter":{},"headers":[],"relativePath":"js/JS数据类型.md","filePath":"js/JS数据类型.md"}`),a=n({name:`js/JS数据类型.md`},[[`render`,function(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",60)]])}]]);export{i as __pageData,a as default};

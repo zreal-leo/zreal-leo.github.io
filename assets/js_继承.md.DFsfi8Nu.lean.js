@@ -1,1 +1,0 @@
-import{_ as i,o as a,c as n,ak as l}from"./chunks/framework.C-WF5q-n.js";const g=JSON.parse('{"title":"继承","description":"","frontmatter":{},"headers":[],"relativePath":"js/继承.md","filePath":"js/继承.md"}'),h={name:"js/继承.md"};function p(k,s,e,t,r,E){return a(),n("div",null,[...s[0]||(s[0]=[l("",45)])])}const y=i(h,[["render",p]]);export{g as __pageData,y as default};

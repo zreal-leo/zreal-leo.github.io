@@ -1,0 +1,1 @@
+import{at as e,it as t,n,vt as r}from"./chunks/framework.B9ZI2SGc.js";var i=JSON.parse(`{"title":"生命周期","description":"","frontmatter":{},"headers":[],"relativePath":"vue/生命周期.md","filePath":"vue/生命周期.md"}`),a=n({name:`vue/生命周期.md`},[[`render`,function(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",25)]])}]]);export{i as __pageData,a as default};

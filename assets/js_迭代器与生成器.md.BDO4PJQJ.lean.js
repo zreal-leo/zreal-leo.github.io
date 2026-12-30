@@ -1,0 +1,1 @@
+import{at as e,it as t,n,vt as r}from"./chunks/framework.B9ZI2SGc.js";var i=JSON.parse(`{"title":"Iterator","description":"","frontmatter":{},"headers":[],"relativePath":"js/迭代器与生成器.md","filePath":"js/迭代器与生成器.md"}`),a=n({name:`js/迭代器与生成器.md`},[[`render`,function(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",13)]])}]]);export{i as __pageData,a as default};
