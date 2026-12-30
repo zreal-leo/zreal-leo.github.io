@@ -25,15 +25,15 @@
   },
   "homepage": "https://github.com/zreal-leo/zreal-leo.github.io#readme",
   "dependencies": {
-    "mermaid": "^11.15.0",
-    "vitepress": "2.0.0-alpha.17",
-    "vue": "^3.5.30"
+    "mermaid": "^13.0.0",
+    "vitepress": "2.0.0-alpha.21",
+    "vue": "^3.5.48"
   },
   "devDependencies": {
-    "@commitlint/config-conventional": "^20.4.4",
-    "commitlint": "^20.4.4",
+    "@commitlint/config-conventional": "^21.3.0",
+    "commitlint": "^21.3.0",
     "husky": "^9.1.7",
-    "markdownlint-cli": "^0.48.0"
+    "markdownlint-cli": "^0.50.1"
   },
-  "packageManager": "pnpm@11.0.9"
+  "packageManager": "pnpm@12.31.0"
 }
